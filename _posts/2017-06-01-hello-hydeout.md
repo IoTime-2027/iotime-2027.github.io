@@ -12,7 +12,7 @@ IoTime 2027 (WS-07) is a workshop held in conjunction with the **[IEEE Consumer 
 - Acceptance Notification: *November 10, 2026*
 - Camera-Ready Paper Submission Deadline: *November 23, 2026*
 - Conference days: *January 9-12, 2027, Las Vegas, NV, USA*
-- Workshop day: *January 9, 2027*
+- Workshop day: *to be defined*
 
 CALL FOR TECHNICAL PAPERS
 ---------------------------
