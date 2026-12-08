@@ -3,6 +3,6 @@ layout: category
 title: Keynote
 ---
 
-The IoTime 2027 keynote speaker will be announced here.
+**When:** Saturday, January 9, 2027, **09:15–10:25** (during the [workshop program]({{ '/category/program' | relative_url }}))
 
-See the **[workshop program]({{ '/category/program' | relative_url }})** for the schedule.
+The IoTime 2027 keynote speaker will be announced here.
