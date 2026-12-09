@@ -25,7 +25,7 @@ title: Program
 | Time | Paper | Authors |
 |------|-------|---------|
 | 11:00–11:18 | RTT-Band Stabilization for Time-Critical Transport over Shallow-Buffered Networks: From a Single Bottleneck Node to Multiple Bottleneck Nodes | Hideki Tode |
-| 11:18–11:36 | MALTI: A Material-Aware Learner Model for Transport Layer Intelligence in Underground IoT Networks | Rummana N Rahman, Cheng-Hsin Hsu, Nalini Venkatasubramanian |
+| 11:18–11:36 | TwinSync: A Secure Channel for State Synchronization in Time-Critical Digital Twins | Luís Felipe Baptista da Silva, Fabio Costa |
 | 11:36–11:54 | A New Transmission Scheduling Strategy for more Efficient Wireless Multimedia Sensor Networks | Ismail Bezzine, Audace Manirabona, Saadi Boudjit, Samia Bouzefrane |
 | 11:54–12:12 | Multi-Layer QoS Intent-to-Realization Assurance for Programmable N6 Enforcement in Industrial 5G Networks | Ashok Karukutla, Raddad Almaayn, Henok Berhanu Tsegaye, Petro Mushidi Tshakwanda, Abid Mohammad Ali, Harsh Kumar, Michael Devetsikiotis |
 | 12:12–12:30 | Scalable Network and Computational Resource Allocation for Efficient and Fair Multi-Server Edge Cloud via Online Flow Grouping | Shota Akiyoshi, Kazuya Tsukamoto, Yuzo Taenaka |
@@ -45,7 +45,7 @@ title: Program
 | Time | Paper | Authors |
 |------|-------|---------|
 | 16:00–16:20 | Data Stores for Cyber-Physical System Telemetry: Comparison of Self-Managed, Managed, and Serverless Deployments | Matteo Battilori, Leonardo Montecchiari, Lorenzo Gigli, Luca Bedogni |
-| 16:20–16:40 | TwinSync: A Secure Channel for State Synchronization in Time-Critical Digital Twins | Luís Felipe Baptista da Silva, Fabio Costa |
+| 16:20–16:40 | MALTI: A Material-Aware Learner Model for Transport Layer Intelligence in Underground IoT Networks | Rummana N Rahman, Cheng-Hsin Hsu, Nalini Venkatasubramanian |
 | 16:40–17:00 | Beyond Deadlines and Freshness: Predictive State-Aware Scheduling for Digital Twins | Yassine El-Ouardi, Ouassim Karrakchou |
 | 17:00–17:20 | Freshness over Completeness: End-to-End Alert Timing of a Learned LiDAR Obstacle-Alerting Pipeline for Rotorcraft | Adam Hooven, Mohammad S Khan, Biju Bajracharya |
 | 17:20–17:30 | *Closing remarks* | |
