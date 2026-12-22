@@ -11,7 +11,7 @@ title: Program
 | Time | Session |
 |------|---------|
 | 09:00–09:15 | IoTime Intro |
-| 09:15–10:25 | [Keynote]({{ '/category/Keynote' | relative_url }}) *(details TBA)* |
+| 09:15–10:25 | Keynote: *Cutting Latency Where It Counts: Ten Years of Time-Critical Mobility at the MASA Living Lab* (Prof. Roberto Cavicchioli, University of Modena and Reggio Emilia) |
 | 10:25–11:00 | Break |
 | 11:00–12:30 | IoTime #1 — Time-Critical IoT (5 talks, 18 minutes each) |
 | 12:30–14:00 | Lunch |
@@ -19,6 +19,8 @@ title: Program
 | 15:30–16:00 | Break |
 | 16:00–17:20 | IoTime #3 — DT and CPS (4 talks, 20 minutes each) |
 | 17:20–17:30 | Closing remarks |
+
+Keynote abstract and speaker bio: **[Keynote]({{ '/category/Keynote' | relative_url }})** page.
 
 ## IoTime #1 — Time-Critical IoT (11:00–12:30)
 
